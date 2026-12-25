@@ -1,0 +1,78 @@
+/* Portfolio masthead and illustrated introduction */
+:root { --red:#bb2334; --accent-red:#ff8590; --navy:#102841; scroll-padding-top:0 }
+html[data-theme=day] { --bg:#fff; --surface:#eff3f7; --text:var(--navy); --muted:#49596c; --accent-red:var(--red); --yellow:#ffd67b }
+body { background:var(--bg); color:var(--text) }
+body .top-controls, .mast { position:relative; inset:auto; width:100%; padding:0 6%; display:flex; align-items:center; gap:22px }
+body .top-controls { background:var(--navy); height:40px; z-index:41 }
+body .top-controls :is(button,.location-chip),body.past-hero .top-controls :is(button,.location-chip) {
+  border:none; padding:0; background:none; color:white; font-size:14px; font-weight:400; height:100%; gap:8px
+}
+.location-chip { margin-right:auto }
+body .top-controls button img { width:15px; filter:invert(1) }
+.mast { background:var(--bg); justify-content:space-between; height:86px; z-index:40 }
+.brand { font: bold 29px Georgia,serif; letter-spacing:-1px; display:flex; align-items:center; gap:14px }
+.brand b { color:white; background:var(--red); padding:9px 13px 9px 9px; font:30px Georgia,serif; letter-spacing:-4px }
+#menu { display:none }
+.mast .bottom-nav { position:static; transform:none; background:none; border:none; box-shadow:none; padding:0; width:auto; gap:clamp(16px,2.4vw,46px); backdrop-filter:none }
+.mast .bottom-nav a { padding:12px 0; border-radius:0; font-size:17px; box-shadow:none; background:none }
+.mast .bottom-nav a:is(.active,:hover) { color:var(--accent-red) }
+.mast .bottom-nav a img { display:none }
+.mast .bottom-nav .resume-link,.valley-copy .fly-in { color:white; background:var(--red); padding:14px 25px; border-radius:2px; font:bold 16px Bricolage,Arial }
+.mast .bottom-nav .resume-link:hover,.valley-copy .fly-in:hover { background:#901529; color:white }
+#home { height:auto; min-height:0 }
+#home .valley-stage { position:relative; height:clamp(510px,43vw,740px); min-height:0; display:flex; align-items:center; justify-content:flex-end; padding:0 6% }
+#home .landscape img { object-position:50% 70% }
+#home .landscape:after { background:none }
+#home .valley-copy { position:relative; inset:auto; background:var(--bg); color:var(--text); text-shadow:none; width:clamp(430px,38vw,640px); padding:clamp(35px,3.5vw,66px); border-top:5px solid var(--red); text-align:left }
+.valley-copy .greeting,.section>.eyebrow,.journey-heading .eyebrow,.work-heading .eyebrow { font:700 15px Bricolage,Arial; letter-spacing:.12em; text-transform:uppercase; color:var(--accent-red); margin-bottom:16px }
+#home h1 { font:normal clamp(50px,4.8vw,84px)/1.05 Georgia,serif; letter-spacing:-.045em }
+.valley-copy .hero-subtitle { font:normal clamp(18px,1.38vw,23px)/1.5 Bricolage,Arial; margin:18px 0 0; color:var(--muted) }
+.valley-copy .fly-in { margin:26px 0 0 }
+#home .world-places { display:flex; align-items:stretch; justify-content:center; background:var(--navy); padding:0 5%; overflow:auto }
+#home .place { position:static; transform:none; display:flex; justify-content:center; background:none; padding:24px 2vw; box-shadow:none; border:none; border-right:1px solid #ffffff40; border-radius:0; flex:1; color:white }
+#home .place:hover,#home .place:focus-visible { background:var(--red) }
+#home .place:last-child { border:none }
+#home .place-mark,#home .place:after { display:none }
+#home .place small { font-size:14px; background:none; padding:0; color:#cfdae5 }
+#home .place span:not(.place-mark) { font-size:17px }
+main>.section { background:var(--bg); padding-block:82px; border-bottom:1px solid var(--line) }
+main>section::before { display:none }
+main .section h2, .journey-heading h2 { font:normal clamp(36px,4vw,68px)/1.08 Georgia,serif; letter-spacing:-.035em }
+main .story h2 { font-size:clamp(26px,2.55vw,42px); line-height:1.32; max-width:970px }
+.story>h2 span { text-decoration:none }
+.story-notes { padding-top:52px }
+.story .paper-note { --rotation:0deg; background:var(--surface); color:var(--text); box-shadow:none; border-top:3px solid var(--red); border-radius:0 }
+.paper-note small,.paper-note span { font-size:14px }
+.guide-launch { background:var(--navy); color:white }
+.guide-launch img { filter:invert(1) }
+@media(max-width:1000px) {
+  #menu { display:block; padding:10px 14px; border:0; font-weight:bold }
+  .mast .bottom-nav { display:none }
+  .mast .bottom-nav.expanded { display:flex; position:absolute; inset:100% 0 auto; background:var(--bg); flex-direction:column; border-radius:0; gap:0; padding:12px 0 22px; box-shadow:0 12px 15px #0002 }
+  #home .world-places { justify-content:flex-start; padding:0 }
+  #home .place { padding:20px }
+}
+@media(max-width:700px) {
+  body .top-controls,.mast { gap:10px; padding:0 4% }
+  .mast { height:72px }
+  .brand { font-size:23px; gap:9px }
+  .brand b { font-size:23px }
+  .record-dot { display:none }
+  #music-toggle { margin-left:auto }
+  #home .valley-stage { display:block; height:auto; padding:0; background:var(--bg) }
+  #home .landscape { position:relative; height:65vw }
+  #home .valley-copy { width:92%; padding:25px 18px; margin:-32px auto 0 }
+  #home h1 { font-size:clamp(36px,11vw,58px) }
+  .valley-copy .greeting { font-size:14px; margin-bottom:10px }
+  .valley-copy .hero-subtitle { margin-top:12px }
+  .valley-copy .fly-in { margin-top:18px }
+  main>.section { padding-block:55px }
+  .story-notes { flex-direction:column; align-items:center; gap:16px }
+  .story .paper-note { width:100%; min-height:0; margin:0 }
+}
+@media(max-width:700px) {
+  #home .world-places { flex-wrap:wrap }
+  #home .place { flex:1 1 45%; padding:14px 4px; border-bottom:1px solid #ffffff40 }
+  #home .campus { flex-basis:100% }
+  #home .place span:not(.place-mark) { font-size:15px }
+}
