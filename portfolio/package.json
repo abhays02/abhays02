@@ -10,6 +10,6 @@
     "start": "node --env-file-if-exists=.env server/server.mjs",
     "dev": "node --env-file-if-exists=.env server/server.mjs",
     "test": "node --test test/*.test.mjs",
-    "check": "node --check server/server.mjs && node --check server/api.mjs && node --check dist/app.js && node --check dist/neural.js && node --check dist/projects.js && node --check dist/hero-scene.js && node --check dist/hero-timeline.js && node --check dist/hero-renderer.js"
+    "check": "node --check server/server.mjs && node --check server/api.mjs && node --check dist/app.js && node --check dist/neural.js && node --check dist/projects.js && node --check dist/hero-scene.js && node --check dist/hero-timeline.js && node --check dist/hero-renderer.js && node --check dist/flight.js && node --check dist/guide.js"
   }
 }

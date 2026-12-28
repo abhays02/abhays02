@@ -1,27 +1,90 @@
 <!doctype html>
-<html lang="en" data-theme="night"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1d1d1b"><meta name="description" content="The world of Abhay Shukla. AI engineer, full-stack builder and founder. Explore the journey, projects and systems behind the work."><title>Abhay Shukla — A world of things built.</title><link rel="preload" as="image" href="assets/valley-day.webp"><link rel="preload" as="font" href="assets/bricolage-800.ttf" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css"></head>
-<body><a class="skip" href="#work">Skip to work</a><div class="cinematic-shell" aria-hidden="true"><canvas id="cinematic-canvas"></canvas><div class="cinematic-grid"></div><div class="cinematic-vignette"></div></div><aside class="scene-rail" aria-label="Scene progress"><span class="scene-rail-label">SCROLL / ENTER THE WORLD</span><div class="scene-rail-line"><i></i></div><span class="scene-rail-count">01 / 07</span></aside>
-<header class="top-controls"><span class="location-chip">MOHALI, INDIA <span id="local-time"></span></span><button id="music-toggle" aria-pressed="false"><span class="record-dot"></span><span class="music-text">Play ambience</span><img src="assets/icons/play-fill.svg" alt=""></button><button id="theme-toggle" aria-label="Switch to day mode"><img src="assets/icons/sun.svg" alt=""><span>Day</span></button></header>
-<nav class="bottom-nav" aria-label="Main navigation"><a href="#home" class="active">Home</a><a href="#journey"><img src="assets/icons/map.svg" alt="">Journey</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><a class="resume-link" href="Abhay-Shukla-Resume.pdf" target="_blank" rel="noopener">Resume <img src="assets/icons/arrow-up-right.svg" alt=""></a></nav>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ABHAY SHUKLA — Flight log | abhays02.tech</title>
+<meta name="description" content="Follow Abhay Shukla’s journey from building flight controls in Mohali to developing speech recognition and healthcare software.">
+<link rel="preload" href="assets/desk.png" as="image"><link rel="stylesheet" href="flight.css">
+<script defer src="flight.js"></script><script defer src="projects.js"></script></head>
+<body>
+<header><button class="logo" data-go="0"><b>AS</b><span>abhays02.tech</span></button>
+<div id="browse"><button data-panel="0">Projects</button><button data-panel="1">Case study</button><button data-panel="2">Toolkit</button></div><button id="tour"><span class="beacon"></span> AI tour</button><button id="sound-toggle" aria-label="Turn sound effects on" aria-pressed="false"><img src="assets/icons/volume-mute.svg" alt=""></button></header>
 <main>
-<section class="valley-track" id="home" aria-label="Abhay’s world"><div class="valley-stage"><div class="landscape"><img class="landscape-day" src="assets/valley-day.webp" alt="Illustrated Himalayan lake valley with an engineer and his laptop on a stone terrace, a campus and a hillside research studio" fetchpriority="high"><img class="landscape-night" src="assets/valley-night.webp" alt="" aria-hidden="true"><canvas id="fireflies" aria-hidden="true"></canvas></div><div class="valley-copy"><p class="greeting">hey, I’m Abhay</p><h1>Building things<br>that think.<br class="mobile-break"> And work.</h1><p class="hero-subtitle">AI engineer. Full-stack builder.<br class="mobile-break"> Founder since 2019.</p><a class="fly-in" href="#story">scroll to fly in <img src="assets/icons/arrow-down.svg" alt=""></a></div>
-<div class="world-places" aria-label="Explore places in my world"><button class="place campus" data-stop="1"><span class="place-mark">CU</span><span>Chandigarh University</span><small>2021</small></button><button class="place studio-place" data-stop="6"><span class="place-mark">Y</span><span>Yosemite MD</span><small>2026</small></button><button class="place speech-place" data-stop="4"><span class="place-mark">A</span><span>Aaizel</span><small>2025</small></button><button class="place projects-place" data-target="work"><span class="place-mark">AS</span><span>Things I built</span></button><button class="place me-place" data-target="about"><span class="place-mark">AS</span><span>Me</span></button></div><p class="world-caption">a little world. a lot of curiosity.</p></div></section>
-<section class="story section" id="story"><p class="eyebrow">How I got here</p><h2>I started by building <span>websites.</span> Then I got curious about how machines <span>learn.</span> Now I connect the model, the product, and everything it takes to <span>make it work.</span></h2><div class="story-notes"><div class="paper-note yellow-note"><span>THE FIRST CHAPTER</span><strong>Started in 2019.<br>Still a builder.</strong><small>Hostsac → Aerwolf → AI</small></div><div class="paper-note white-note"><span>CLASS OF 2025</span><strong>Computer science.<br>A little more curious.</strong><small>Chandigarh University · AI & ML</small></div><div class="paper-note blue-note"><span>IN THE REAL WORLD</span><strong>14 seconds<br>became 600ms.</strong><small>Patient records · Yosemite MD</small></div></div><p class="hand-note">go ahead, move these around</p><div class="company-line"><span>I’ve built with</span><strong>Yosemite MD</strong><strong>Aaizel</strong><strong>Sofly</strong><strong>Aerwolf</strong></div></section>
-<section class="journey-track" id="journey" aria-label="My career journey"><div class="journey-stage"><div class="journey-heading"><p class="eyebrow">The journey</p><h2>Engineer by degree,<br>builder by instinct.</h2><p>Seven stops from 2019 to 2026.<br class="mobile-break"> Scroll to walk the path.</p></div><div class="map-viewport" id="map-viewport"><div class="map-world" id="map-world"><img class="map-art" src="assets/journey-map.webp" alt="Illustrated city map of Abhay’s career journey"><canvas id="journey-route" aria-hidden="true"></canvas><div id="map-pins"></div></div></div><div class="map-controls" aria-label="Map controls"><button id="map-reset" aria-label="Recenter map"><img src="assets/icons/arrow-clockwise.svg" alt=""></button><button id="map-in" aria-label="Zoom in"><img src="assets/icons/plus.svg" alt=""></button><button id="map-out" aria-label="Zoom out"><img src="assets/icons/dash.svg" alt=""></button></div><article class="journey-card" id="journey-card" aria-live="polite"></article><div class="journey-bottom"><div class="journey-dots" id="journey-dots" aria-label="Choose a career stop"></div><span id="journey-years">2019 → 2026</span></div></div></section>
-<section class="section work-section" id="work"><div class="work-heading"><p class="eyebrow">Selected work</p><h2>Things I built,<br>and what they changed.</h2><p>Models, products, and the space between.<br>Pick a card. Go inside the build.</p></div><div class="work-layout"><div class="work-box"><img class="box-art" src="assets/project-box.webp" alt="Open wooden box holding interactive project cards" loading="lazy"><div class="repo-ring" id="repo-ring"></div><img class="box-front" src="assets/project-box.webp" alt="" aria-hidden="true" loading="lazy"><p class="box-label">THINGS I BUILT</p></div><div class="work-list" id="repo-index"></div></div><div class="work-facts"><button data-project="health"><strong>6×</strong><span>faster claims processing<small>Yosemite MD</small></span><img src="assets/icons/arrow-up-right.svg" alt=""></button><button data-project="speech"><strong>&lt;1s</strong><span>multilingual speech-to-text<small>Aaizel</small></span><img src="assets/icons/arrow-up-right.svg" alt=""></button><button data-project="vision"><strong>30%</strong><span>faster image preprocessing<small>Sofly</small></span><img src="assets/icons/arrow-up-right.svg" alt=""></button></div><div class="github-header"><h3>And a few more rabbit holes.</h3><a href="https://github.com/abhays02" target="_blank" rel="noopener">Explore GitHub <img src="assets/icons/arrow-up-right.svg" alt=""></a></div><p id="repo-status" class="subtle" role="status">Loading public repositories…</p><div id="more-repos" class="more-repos"></div></section>
-<section class="section toolkit" id="skills"><p class="eyebrow">My stack</p><h2>From the first question<br>to the shipped system.</h2><p>The tools I use to connect intelligence with the real world.</p><button class="unwrap" id="unwrap" aria-expanded="false"><img src="assets/icons/box.svg" alt=""><span>My toolkit.<small>Tap to unpack</small></span><img src="assets/icons/plus.svg" alt=""></button><div class="tool-grid" id="tool-grid" hidden></div><p id="tool-description" class="tool-description" aria-live="polite">Every tool has a job. Tap one to explore.</p></section>
-<section class="section about-section" id="about"><p class="eyebrow">The person behind the builds</p><h2>Curiosity has<br>been the constant.</h2><div class="about-board"><figure class="portrait-card draggable"><img src="assets/character-2.webp" alt="An original illustrated engineer character representing Abhay"><figcaption>hey, I’m Abhay. still building.</figcaption></figure><div class="about-copy"><p class="eyebrow">MOHALI, PUNJAB</p><h3>AI engineer.<br>Full-stack developer.<br>Occasional “what if?”</h3><p>I get called in for the question nobody has answered yet. The performance problem nobody can locate. The product that needs building from scratch.</p><p>From a hosting agency in 2019, to drones, to multilingual speech and agentic systems. The thread is always the same: learn it, build it, make it useful.</p><a href="Abhay-Shukla-Resume.pdf" target="_blank" rel="noopener">The full story is in my resume <img src="assets/icons/arrow-up-right.svg" alt=""></a></div><div class="boarding-pass draggable"><small>WHERE TO NEXT?</small><strong>MOHALI <img src="assets/icons/arrow-up-right.svg" alt=""> ANYWHERE</strong><div><span>PASSENGER<br><b>Abhay Shukla</b></span><span>OPEN TO<br><b>Remote & relocation</b></span></div></div></div></section>
-<section class="section contact" id="contact"><p class="eyebrow">One handle. A few ways in.</p><h2>Good things start<br>with a conversation.</h2><p>Find me as <strong>@abhays02</strong>. Bring a project, a question, or just say hello.</p>
-<a class="contact-cta" href="mailto:shuklaabhay075@gmail.com">Let’s talk <img src="assets/icons/arrow-up-right.svg" alt=""></a>
-<div class="contact-cards" aria-label="Contact and social links">
-<a href="mailto:shuklaabhay075@gmail.com" class="social-email"><img src="assets/icons/chat-dots.svg" alt=""><h3>Email me</h3><span>shuklaabhay075@gmail.com</span></a>
-<a href="https://www.linkedin.com/in/abhays02/" class="social-linkedin" target="_blank" rel="noopener"><span class="social-mark" aria-hidden="true">in</span><h3>LinkedIn</h3><span>@abhays02 · The work and the journey.</span></a>
-<a href="https://g.dev/abhays02" class="social-gdev" target="_blank" rel="noopener"><img src="assets/icons/code-slash.svg" alt=""><h3>Google Dev</h3><span>g.dev/abhays02 · The developer side.</span></a>
-<a href="https://www.instagram.com/abhays02/" class="social-instagram" target="_blank" rel="noopener"><svg class="social-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="7"/><circle cx="16" cy="16" r="6"/><circle cx="24" cy="8" r="1" fill="currentColor"/></svg><h3>Instagram</h3><span>@abhays02 · Beyond the code.</span></a>
-<a href="https://github.com/abhays02" class="social-github" target="_blank" rel="noopener"><img src="assets/icons/git.svg" alt=""><h3>GitHub</h3><span>@abhays02 · Go straight to the source.</span></a>
-<a href="Abhay-Shukla-Resume.pdf" download><img src="assets/icons/layers.svg" alt=""><h3>Resume</h3><span>One click. The full picture.</span></a>
-</div><div class="contact-bottom"><button id="copy-email">Copy email <img src="assets/icons/copy.svg" alt=""></button><button id="share-profile">Copy profile link <img src="assets/icons/arrow-up-right.svg" alt=""></button></div><footer><span>ABHAY SHUKLA © <span id="year"></span></span><span>Made of curiosity. Built to work.</span></footer></section>
-</main>
-<button class="sound-button" id="sound-toggle" aria-label="Turn sound effects on" aria-pressed="false"><img src="assets/icons/volume-mute.svg" alt=""></button><button class="guide-launch" id="guide-launch" aria-expanded="false" aria-controls="guide"><img src="assets/icons/chat-dots.svg" alt=""><span>Ask about me</span></button>
-<dialog class="guide-panel" id="guide"><div class="guide-top"><div><p class="eyebrow">Your guide to my work</p><h3>Ask away.</h3></div><button class="dialog-close" aria-label="Close AI guide"><img src="assets/icons/x-lg.svg" alt=""></button></div><p>Experience, projects, skills. Answers from my resume.</p><form id="ask-form"><label class="sr-only" for="question">Ask about Abhay</label><input id="question" maxlength="1500" placeholder="What would you like to know?" required autocomplete="off"><button type="submit" aria-label="Ask question"><img src="assets/icons/arrow-up-right.svg" alt=""></button></form><div class="suggestions"><button data-question="What has Abhay built?">What have you built?</button><button data-question="Tell me about Abhay’s skills">Your skills?</button><button data-question="Tell me about Abhay’s experience">The journey?</button></div><div id="ai-verification"></div><div id="answer" class="answer" hidden aria-live="polite"></div></dialog>
-<dialog id="repo-dialog"><button class="dialog-close" aria-label="Close repository demo"><img src="assets/icons/x-lg.svg" alt=""></button><div id="repo-detail"></div></dialog><dialog id="project-dialog"><button class="dialog-close" aria-label="Close case study"><img src="assets/icons/x-lg.svg" alt=""></button><div id="project-detail"></div></dialog><div class="toast" id="toast" role="status"></div><script src="app.js" defer></script><script src="projects.js" defer></script></body></html>
+<section id="home"><div class="art desk"></div>
+<svg class="loop" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true"><path d="M385 138 C760 40 571 -5 529 81 S834 130 687 230 Q620 251 572 340"/></svg>
+<div class="intro"><h1>Hey, I’m Abhay.<br>I build things that fly.</h1>
+<p>AI engineer • Full-stack developer • Founder</p><div class="actions"><button data-panel="0">View my work</button><a href="Abhay-Shukla-Resume.pdf" download>Résumé</a></div><button data-go="1.6" class="launch"><b>↓</b> Scroll to launch</button></div>
+</section>
+<section id="journey"><div class="art city"></div><div class="atlas">
+<svg viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path id="route"/><path id="traveled"/></svg></div>
+<article class="ticket"><div aria-live="polite" id="entry"></div>
+<svg class="draft" viewBox="0 0 300 85" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+<path stroke-dasharray="5 4" stroke-width=".8" d="M10 18H290M10 61H290M150 0V85M48 0V85M252 0V85"/>
+<g id="arm"><path d="M124 34L51 24V30L120 48M49 15V8M37 21Q48 17 59 21V30Q48 32 37 30Z"/><ellipse cx="48" cy="9" rx="39" ry="4"/><path d="M102 44L58 52V60L120 56M54 50V41M43 51H65V62H43ZM50 63L55 78H60L61 63"/><ellipse cx="54" cy="41" rx="45" ry="5"/></g>
+<use href="#arm" transform="translate(300 0) scale(-1 1)"/><path d="M109 38L128 22H172L191 38L180 61H120ZM109 38H191M134 60V77H166V60M124 42H136V48H124ZM164 42H176V48H164Z"/><circle cx="150" cy="63" r="12"/><circle cx="150" cy="63" r="7"/></svg>
+<div class="ticketnav"><button id="prev" aria-label="Previous stop">‹</button><span id="count"></span><button id="next" aria-label="Next stop">›</button></div></article></section>
+<section id="work"><div class="art desk lower"></div>
+<div class="bench"><button class="book" id="openProjects" data-panel="0">Inside my<br>workshop<span>Explore projects</span></button>
+<button id="player" aria-label="Explore Aaizel speech recognition"><span>Speech recognition</span><i>Aaizel</i><b></b></button></div>
+<h2 class="worktitle">Inside my workshop</h2><div class="worklinks"><button data-stop="2">Drone systems</button><button id="demo">ICR Studios</button><button id="research">Grokking</button></div></section>
+<section id="about"><div class="art desk lower"></div>
+<div class="board"><div class="photo"><div class="art desk"></div><span>Mohali, Punjab</span></div>
+<article class="note"><h2>Behind the build.</h2><p>I’m Abhay Shukla. I started a hosting agency in 2019. Since then, I’ve worked on drones that map fields, speech recognition for Indian languages and faster access to patient records.</p><p>I like tracing a problem all the way from the model to the person using it.</p><div><a href="Abhay-Shukla-Resume.pdf" target="_blank">Résumé</a><button id="tools" data-panel="2">My toolkit</button></div></article></div></section>
+<section id="contact"><div class="art city lower"></div><div class="star"></div>
+<div class="closecopy"><h2>What should we<br>build <em>together?</em></h2><div><a class="contact-cta" href="mailto:shuklaabhay075@gmail.com">Email Abhay</a><a target="_blank" rel="noopener" href="https://github.com/abhays02">GitHub</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/abhays02/">LinkedIn</a><details><summary aria-label="More links">•••</summary><aside><a target="_blank" rel="noopener" href="https://g.dev/abhays02">Google Developer</a><a target="_blank" rel="noopener" href="https://www.instagram.com/abhays02/">Instagram</a><a href="Abhay-Shukla-Resume.pdf" download>Download résumé</a></aside></details></div></div></section>
+<div id="air" aria-hidden="true"><div class="body"><img src="assets/air.png" alt=""><i></i><i></i><i></i><i></i></div></div>
+</main><div id="folio" aria-label="Engineering portfolio">
+<article id="builds" class="spread">
+<div class="inner">
+<div class="foliohead"><div><small>Abhay Shukla / Engineering</small><h2>Selected work<span>.</span></h2></div><a href="https://github.com/abhays02" target="_blank" rel="noopener">GitHub</a></div>
+<div class="showcase">
+<div id="choices" aria-label="Choose a project"></div>
+<div id="featured"><div id="screen"></div><div id="caption" aria-live="polite"></div></div>
+</div>
+<button class="continue" data-panel="1">Case study · From 14 s to 600 ms ↓</button>
+</div></article>
+<article id="case" class="spread">
+<div class="inner">
+<small>Yosemite MD / Backend performance</small>
+<h2>Where did 13.4 seconds go?</h2>
+<div class="casegrid">
+<div><p>Opening a patient record took 14 seconds. I followed the request through the services to see where the time went.</p>
+<div id="stages"></div></div>
+<figure class="trace"><figcaption>Patient record load time</figcaption>
+<div class="latency"><strong id="latency">14 s</strong><span>40,000+ records<br>Encrypted table</span></div>
+<div class="track"><div></div></div><div class="axis"><span>0</span><span>7 s</span><span>14 s</span></div>
+<div id="diagram"></div><p id="explain" aria-live="polite"></p>
+</figure>
+</div>
+<button class="continue" data-panel="2">Next · Tools I use ↓</button>
+</div></article>
+<article id="stack" class="spread">
+<div class="inner">
+<small>Engineering toolkit</small>
+<h2>From model to production<span>.</span></h2>
+<div class="toolgrid"><div id="rack"></div>
+<article id="toolcard" aria-live="polite"></article></div>
+<div class="endlinks"><button class="continue" id="repoBrowse">Browse repositories</button><a href="Abhay-Shukla-Resume.pdf" download>Download résumé ↓</a></div>
+</div></article>
+</div>
+
+<nav aria-label="Portfolio"><div id="marker"></div><button data-go="0">Home</button><button data-go="1.6">Journey</button><button data-panel="0">Work</button><button data-go="10.25">About</button><button data-go="12">Contact</button></nav>
+<dialog id="info"><button class="close" aria-label="Close">×</button><div id="description"></div></dialog>
+<dialog id="projects"><button class="close" aria-label="Close projects">×</button><h2>My workshop</h2><div id="repo-ring" hidden></div><div id="repo-index"></div><details><summary id="repo-status">More repositories</summary><div id="more-repos"></div></details></dialog>
+<dialog id="repo-dialog"><button class="close" aria-label="Close demo">×</button><div id="repo-detail"></div></dialog>
+<aside id="cinema" hidden aria-label="Narrated tour">
+<div id="haze"></div>
+<div id="film"><span>ICR Studios · Recorded demo</span><video muted playsinline preload="none" poster="assets/icr-studio.png" data-file="assets/icr-walkthrough.mp4"></video></div>
+<div id="pilot"><div id="orb"></div><b>Mira</b> AI flight guide</div>
+<button id="leave">Exit tour ×</button>
+<div class="deck">
+<div id="words"></div>
+<div class="transport"><button id="play" aria-label="Pause tour">Ⅱ</button>
+<button id="back" aria-label="Previous chapter">❮</button>
+<select id="chapters" aria-label="Choose chapter"></select>
+<button id="forward" aria-label="Next chapter">❯</button>
+<input type="range" min="0" max="85" step=".05" value="0" id="seek" aria-label="Seek in tour">
+<time>0:00</time><button id="cc" aria-pressed="true" aria-label="Captions">CC</button>
+<button id="mute" aria-label="Mute guide"><img src="assets/icons/volume-up.svg" alt=""></button></div></div>
+<audio preload="auto" data-file="assets/mira.mp3" id="guideAudio"></audio>
+</aside>
+<script defer src="guide.js"></script></body></html>
