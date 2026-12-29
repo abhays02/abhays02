@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/neural-header.svg" width="1000" alt="abhays02 — NEURAL // DEVELOPER SYSTEM. Animated terminal cycling through AI/ML developer, full-stack developer, and building intelligent digital products." />
+  <a href="https://abhays02.tech/"><img src="assets/GitHub-Flight-Log-Animated.gif" width="1000" alt="Animated Flight-Log profile banner with an orange drone, Abhay Shukla, AI/ML, full-stack, maker. Explore my work." /></a>
+</p>
+
+<p align="center">
+  <img src="assets/flight-log-workflow.gif" width="720" alt="Profile workflow: explore projects, inspect source, and get in touch." />
 </p>
 
 <p align="center">
@@ -8,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://abhays02.github.io/abhays02/"><img src="assets/button-portfolio.svg" width="220" alt="Enter my interactive portfolio" /></a>
+  <a href="https://abhays02.tech/"><img src="assets/button-portfolio.svg" width="220" alt="Enter my interactive portfolio" /></a>
   <a href="mailto:shuklaabhay075@gmail.com"><img src="assets/button-contact.svg" width="220" alt="Contact me by email" /></a>
   <br />
   <a href="https://www.linkedin.com/in/abhays02/"><img src="assets/button-linkedin.svg" width="220" alt="LinkedIn — abhays02" /></a>
@@ -127,8 +131,8 @@ Have a messy workflow, an ML experiment, or a product that needs building? Bring
 
 **Direct line:** [Email me](mailto:shuklaabhay075@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhays02/) · [Google Developer](https://g.dev/abhays02) · [Instagram](https://www.instagram.com/abhays02/) · [GitHub](https://github.com/abhays02)
 
-**Go deeper:** [Interactive portfolio](https://abhays02.github.io/abhays02/) · [All public repositories](https://github.com/abhays02?tab=repositories)
+**Go deeper:** [Interactive portfolio](https://abhays02.tech/) · [All public repositories](https://github.com/abhays02?tab=repositories)
 
-<sub>Custom domain setup for <code>abhays02.tech</code>: [Cloudflare connection guide](docs/custom-domain.md). The domain is not presented as connected until hosting, DNS, and HTTPS are verified.</sub>
+<sub>Portfolio: [abhays02.tech](https://abhays02.tech/) · [Cloudflare connection guide](docs/custom-domain.md).</sub>
 
 <img src="assets/neural-footer.svg" width="1000" alt="End of transmission. Keep the curiosity. Build the next thing." />
